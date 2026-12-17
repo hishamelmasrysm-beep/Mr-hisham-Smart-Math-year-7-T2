@@ -1,0 +1,9 @@
+{
+  "appId": "com.smartschool.math.year7t2",
+  "appName": "Year 7 Math T2",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
